@@ -11,7 +11,6 @@ I'm interested in mobile application development, backend engineering, and softw
 - 📱 Hands-on experience in Flutter mobile development.
 - 💻 Experience with Node.js and Spring Boot.
 - 🌱 Currently improving my React and full-stack development skills.
-- 🔍 Interested in microservices, software testing, and distributed systems.
 - 💼 Open to internship opportunities.
 
 
